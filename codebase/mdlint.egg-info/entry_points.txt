@@ -1,0 +1,2 @@
+[console_scripts]
+mdlint = mdlint.cli:main
